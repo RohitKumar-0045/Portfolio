@@ -15,7 +15,7 @@ const projects = [
             "SQLite",
             "AI Assistant",
         ],
-        githubUrl: "https://github.com/RohitKumar-0045",
+        githubUrl: "https://github.com/RohitKumar-0045/JARVIS",
     },
     {
         id: 2,
@@ -31,24 +31,25 @@ const projects = [
             "Generative AI",
             "LLM",
         ],
-        githubUrl: "https://github.com/RohitKumar-0045",
+        githubUrl: "https://github.com/RohitKumar-0045/Ai-Food-Recipe-Initial-Code",
     },
-    {
-        id: 3,
-        title: "Social Media Platform",
-        description:
-            "Engineered a full-stack social media platform using React.js, Node.js, Express.js, and MongoDB, enabling users to create content and build connections. Implemented authentication, profile management, RESTful APIs, and responsive user interfaces within a scalable application architecture.",
-        image: "/projects/project3.jpeg",
-        tags: [
-            "React.js",
-            "Node.js",
-            "MongoDB",
-            "Clerk",
-            "ImageKit",
-            "Express.js",
-        ],
-        githubUrl: "https://github.com/RohitKumar-0045",
-    },
+  
+{
+    id: 3,
+    title: "SkillProof – Student Skill Showcase Platform",
+    description:
+        "Developed a full-stack platform connecting students and recruiters, enabling students to create professional profiles, showcase their technical skills, and manage their information through personalized dashboards. Implemented secure authentication, role-based access, recruiter dashboards, and RESTful APIs using React.js, Node.js, Express.js, and MongoDB.",
+    image: "/projects/project3.jpeg",
+    tags: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Clerk",
+        "Tailwind CSS",
+    ],
+    githubUrl: "https://github.com/RohitKumar-0045/SkillProof",
+},
 ];
 
 export const ProjectsSection = () => {
