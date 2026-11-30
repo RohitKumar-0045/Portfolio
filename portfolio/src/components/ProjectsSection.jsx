@@ -39,7 +39,7 @@ const projects = [
     title: "SkillProof – Student Skill Showcase Platform",
     description:
         "Developed a full-stack platform connecting students and recruiters, enabling students to create professional profiles, showcase their technical skills, and manage their information through personalized dashboards. Implemented secure authentication, role-based access, recruiter dashboards, and RESTful APIs using React.js, Node.js, Express.js, and MongoDB.",
-    image: "/projects/project3.jpeg",
+    image: "/projects/Project3.jpeg",
     tags: [
         "React.js",
         "Node.js",
